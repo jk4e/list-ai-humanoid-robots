@@ -792,9 +792,11 @@ Note: Your contributions are welcome! If you notice any missing information, err
 - [Reddit: r/robotics](https://www.reddit.com/r/robotics/)
 - [IEEE ROBOTS](https://robotsguide.com/)
 - [awesome-humanoid-learning](https://github.com/jonyzhang2023/awesome-humanoid-learning)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [Awesome Robot Descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions)
 - [Humanoid.guide](https://humanoid.guide/)
 - [Humanoid Robots Guide](https://humanoidrobotsguide.com/humanoid-robot-comparison/) — task/access comparison with dated maker sources
+- [RoboFinders](https://robofinders.com/humanoid-robot-prices) - Independent robot directory. Humanoid price guide and free CSV, each price linked to the maker's source with a checked date (maintained by the submitter)
 
 ### Videos
 
